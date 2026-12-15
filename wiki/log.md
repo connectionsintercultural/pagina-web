@@ -61,3 +61,7 @@ Se consultó el sitio publicado y se actualizaron portada, copy, servicios, orga
 ## [2026-12-15] decisión | Repositorio público del proyecto
 
 El usuario autorizó vincular el código y la documentación publicable a [GitHub](https://github.com/connectionsintercultural/pagina-web). El repositorio excluye originales, archivos generados y notas internas de infraestructura y verificación.
+
+## [2026-12-15] cambio | Transparencia de marca y correo de contacto
+
+Se aplicó el correo aprobado por el usuario, interculturalconnections@gmail.com, en ambos idiomas. El favicon y las marcas de aliados se sirven con transparencia, y el pie presenta iconos vectoriales de Facebook, Instagram y LinkedIn junto a sus nombres.

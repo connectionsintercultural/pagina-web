@@ -94,7 +94,7 @@ export function Footer({ locale }: { locale: Locale }) {
         <section>
           <h2>{t.footer.social}</h2>
           <ul className="footer-links">
-            {socialLinks.map(link => <li key={link.name}><a href={link.href}>{link.name}<ArrowUpRight size={14} aria-hidden="true" /></a></li>)}
+            {socialLinks.map(link => <li key={link.name}><a href={link.href}><img className="footer-social-icon" src={'/images/social/' + link.icon + '.svg'} width={17} height={17} alt="" />{link.name}</a></li>)}
           </ul>
         </section>
       </div>

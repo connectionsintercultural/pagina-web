@@ -14,12 +14,12 @@ const contactLabel = '+57 304 563 6603';
 export const whatsapp = { href: 'https://wa.me/' + contactDigits, label: contactLabel };
 export const telephone = { href: 'tel:+' + contactDigits, label: contactLabel };
 
-export const email = 'contacto@interculturalconnections.org';
+export const email = 'interculturalconnections@gmail.com';
 
 export const socialLinks = [
-  { name: 'Facebook', href: 'https://www.facebook.com/connectionsintercultural' },
-  { name: 'Instagram', href: 'https://www.instagram.com/intercultural_connections_/' },
-  { name: 'LinkedIn', href: 'https://co.linkedin.com/company/fundaci%C3%B3n-intercultural-connections' },
+  { name: 'Facebook', icon: 'facebook-f', href: 'https://www.facebook.com/connectionsintercultural' },
+  { name: 'Instagram', icon: 'instagram', href: 'https://www.instagram.com/intercultural_connections_/' },
+  { name: 'LinkedIn', icon: 'linkedin-in', href: 'https://co.linkedin.com/company/fundaci%C3%B3n-intercultural-connections' },
 ] as const;
 
 export const navigation = ['home', 'about', 'services', 'solutions', 'projects', 'contact'] as const;

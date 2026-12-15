@@ -22,3 +22,5 @@ La consulta cubrió la portada. El [[wiki/PENDING_INFORMATION#Contenido y verifi
 La [página pública de contacto](https://www.interculturalconnections.org/contactos-2/) confirma `contacto@interculturalconnections.org`, `+57 304 563 6603` y Valledupar, Cesar. Se publica la ciudad. La dirección literal de esa página tiene una numeración de formato ambiguo.
 
 La cabecera y el pie de WordPress enlazan al [Facebook de la Fundación](https://www.facebook.com/connectionsintercultural), [Instagram de la Fundación](https://www.instagram.com/intercultural_connections_/) y a un panel administrativo de LinkedIn. V3 usa el [perfil público institucional en LinkedIn](https://co.linkedin.com/company/fundaci%C3%B3n-intercultural-connections), que identifica a la Fundación y enlaza de vuelta a su dominio.
+
+**Corrección del usuario.** El correo autorizado para V3 es interculturalconnections@gmail.com. El correo descrito en la consulta anterior se conserva como antecedente del sitio legado.

@@ -1,6 +1,7 @@
 import { mkdir } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import sharp from 'sharp';
+import { prepareMarks } from './prepare-transparent-marks.mjs';
 
 const [workshop, symbol] = process.argv.slice(2);
 if (!workshop || !symbol) throw new Error('Usage: node scripts/prepare-revision-media.mjs <hero image> <FIC symbol>');
@@ -18,13 +19,6 @@ const variants = [
   [portrait, 'alianzas-territoriales-mobile-800', 800, 928],
 ];
 
-const marks = {
-  comfacesar: 'LOGO COMFACESAR.png',
-  campusland: 'LOGO CAMPUSLAND.jpg',
-  'alcaldia-el-copey': 'Alcaldia el Copey Cesar.png',
-  'camara-valledupar': 'Logo OBS CCV.png',
-};
-
 await Promise.all([
   ...variants.flatMap(([source, name, width, height]) => {
     const resized = source.clone().resize(width, height, { position: 'centre' });
@@ -33,15 +27,5 @@ await Promise.all([
       resized.webp({ quality: 76 }).toFile(asset('editorial', name + '.webp')),
     ];
   }),
-  ...Object.entries(marks).map(([name, source]) =>
-    sharp(resolve('../DOCS/LOGOS', source))
-      .trim({ threshold: 10 })
-      .resize(248, 108, { fit: 'contain', background: '#ffffff' })
-      .flatten({ background: '#ffffff' })
-      .webp({ lossless: true })
-      .toFile(asset('partners', name + '.webp')),
-  ),
-  sharp(symbol).resize(64, 64, { fit: 'contain', background: '#ffffff' })
-    .png()
-    .toFile(asset('brand', 'fic-favicon.png')),
+  prepareMarks(symbol, asset),
 ]);

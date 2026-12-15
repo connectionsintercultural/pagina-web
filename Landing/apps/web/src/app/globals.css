@@ -97,7 +97,7 @@ p { color: var(--ink-muted); }
   flex: none;
   padding-block: 5px;
   border-radius: .2rem;
-  background: var(--color-paper);
+  background: transparent;
 }
 .brand img { width: clamp(158px, 15vw, 210px); height: auto; }
 .desktop-nav .nav-list, .header-actions { display: flex; align-items: center; gap: clamp(.35rem, 1.35vw, 1.25rem); }
@@ -407,7 +407,12 @@ p { color: var(--ink-muted); }
   align-items: start;
   gap: 1.35rem 1.55rem;
 }
-.footer-brand .brand { padding-inline: .45rem; }
+.footer-brand .brand { padding-inline: 0; }
+.site-footer { background: var(--surface); color: var(--color-brand-deep); }
+.site-footer .footer-inner p, .site-footer .footer-base, .site-footer .footer-links a,
+.site-footer .footer-address a, .site-footer .footer-address span { color: var(--color-brand-deep); }
+.site-footer .footer-base { border-color: var(--line); }
+.site-footer :focus-visible { outline-color: var(--color-brand); }
 .footer-inner p { font-size: .86rem; color: #e0e4ff; margin-top: .7rem; max-width: 29ch; }
 .footer-inner h2 { font-size: 1.04rem; margin-bottom: .55rem; letter-spacing: -.02em; }
 .footer-links a, .footer-address a, .footer-address span {
@@ -427,7 +432,7 @@ p { color: var(--ink-muted); }
 .footer-address img, .footer-address svg, .footer-links svg { flex: none; }
 .footer-address a:hover { text-decoration: underline; text-underline-offset: .2em; }
 .footer-base { border-top: 1px solid #ffffff46; padding-block: .9rem; padding-inline-end: 3.5rem; color: #e0e4ff; }
-.site-footer :focus-visible { outline-color: #9bd9ff; }
+
 .floating-whatsapp {
   position: fixed;
   z-index: 5;
